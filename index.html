@@ -1,1 +1,84 @@
+<html>
+  <head>
+    <style>
+      body {
+        margin: 0;
+        background: lavenderblush;
+        font-family: Verdana, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
 
+      .header {
+        background: thistle;
+        height: 110px;
+        width: 100%;
+        text-align: center;
+        font-family: Georgia, serif;
+        font-size: 38px;
+        font-weight: bold;
+        font-style: italic;
+        color: purple;
+        line-height: 110px;
+      }
+
+      .main {
+        min-height: 500px;
+        padding: 20px;
+        flex: 1;
+      }
+
+      .blocks {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: nowrap;
+      }
+
+      .block {
+        background: deeppink;
+        height: 65px;
+        width: 30%;
+        text-align: center;
+        font-size: 18px;
+        font-weight: bold;
+        font-style: italic;
+        color: white;
+        line-height: 65px;
+        border-radius: 15px;
+      }
+
+      .footer {
+        background: plum;
+        height: 65px;
+        width: 100%;
+        text-align: center;
+        font-family: Georgia, serif;
+        font-size: 18px;
+        font-style: italic;
+        color: purple;
+        line-height: 65px;
+      }
+
+    </style>
+  </head>
+
+  <body>
+
+    <div class="header">Портфоліо</div>
+
+    <div class="main">
+      <div class="blocks">
+        <div class="block">Головна</div>
+        <div class="block">Мої захоплення</div>
+        <div class="block">Плани на майбутнє</div>
+      </div>
+    </div>
+
+    <div class="footer">
+      2026@savondasha
+    </div>
+
+  </body>
+</html>
