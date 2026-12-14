@@ -1,84 +1,234 @@
-<html>
-  <head>
-    <style>
-      body {
-        margin: 0;
-        background: lavenderblush;
-        font-family: Verdana, sans-serif;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-      }
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>Мій світ</title>
+
+  <style>
+
+    body {
+      margin: 0;
+      background: lavenderblush;
+      font-family: Verdana, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .header {
+      background: thistle;
+      min-height: 110px;
+      width: 100%;
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: 38px;
+      font-weight: bold;
+      font-style: italic;
+      color: purple;
+      line-height: 110px;
+    }
+
+    .main {
+      min-height: 500px;
+      padding: 20px;
+      flex: 1;
+    }
+
+    .blocks {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: nowrap;
+    }
+
+    .block {
+      background: deeppink;
+      height: 65px;
+      width: 30%;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      font-style: italic;
+      color: white;
+      line-height: 65px;
+      border-radius: 15px;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: thistle;
+      width: calc(25% - 15px);
+      text-align: center;
+      border-radius: 15px;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 12px;
+    }
+
+    .card div {
+      color: purple;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .card .h {
+      font-family: Georgia, serif;
+      font-size: 20px;
+      font-style: italic;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .footer {
+      background: plum;
+      min-height: 65px;
+      width: 100%;
+      text-align: center;
+      font-family: Georgia, serif;
+      font-size: 18px;
+      font-style: italic;
+      color: purple;
+      line-height: 65px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 600px) {
 
       .header {
-        background: thistle;
-        height: 110px;
-        width: 100%;
-        text-align: center;
-        font-family: Georgia, serif;
-        font-size: 38px;
-        font-weight: bold;
-        font-style: italic;
-        color: purple;
-        line-height: 110px;
+        font-size: 30px;
       }
 
       .main {
-        min-height: 500px;
-        padding: 20px;
-        flex: 1;
+        padding: 12px;
       }
 
       .blocks {
-        display: flex;
-        gap: 20px;
-        justify-content: center;
-        flex-wrap: nowrap;
+        gap: 6px;
       }
 
       .block {
-        background: deeppink;
-        height: 65px;
-        width: 30%;
-        text-align: center;
-        font-size: 18px;
-        font-weight: bold;
-        font-style: italic;
-        color: white;
-        line-height: 65px;
-        border-radius: 15px;
+        font-size: 12px;
+        line-height: normal;
+        height: auto;
+        padding: 15px 3px;
+      }
+
+      .gallery {
+        gap: 10px;
+      }
+
+      .card {
+        width: calc(50% - 5px);
+        padding: 10px;
+      }
+
+      .card img {
+        height: 140px;
+      }
+
+      .card div {
+        font-size: 12px;
+      }
+
+      .card .h {
+        font-size: 16px;
       }
 
       .footer {
-        background: plum;
-        height: 65px;
-        width: 100%;
-        text-align: center;
-        font-family: Georgia, serif;
-        font-size: 18px;
-        font-style: italic;
-        color: purple;
-        line-height: 65px;
+        font-size: 16px;
       }
 
-    </style>
-  </head>
+    }
 
-  <body>
+  </style>
 
-    <div class="header">Портфоліо</div>
+</head>
 
-    <div class="main">
-      <div class="blocks">
-        <div class="block">Головна</div>
-        <div class="block">Мої захоплення</div>
-        <div class="block">Плани на майбутнє</div>
+<body>
+
+  <div class="header">Мій світ</div>
+
+  <div class="main">
+
+    <div class="blocks">
+
+      <div class="block">Головна</div>
+
+      <div class="block">Мої захоплення</div>
+
+      <div class="block">Плани на майбутнє</div>
+
+    </div>
+
+    <div class="gallery">
+
+      <div class="card">
+
+        <img src="photo1.jpg" alt="Малювання">
+
+        <div class="h">Малювання</div>
+
+        <div>Я дуже люблю малювати. Це допомагає мені проявляти свою творчість та відпочивати.</div>
+
       </div>
+
+      <div class="card">
+
+        <img src="photo2.jpg" alt="Волейбол">
+
+        <div class="h">Волейбол</div>
+
+        <div>Мені подобається грати у волейбол та проводити час із друзями.</div>
+
+      </div>
+
+      <div class="card">
+
+        <img src="photo3.jpg" alt="Танці">
+
+        <div class="h">Танці</div>
+
+        <div>Я займаюся східними танцями. Мені подобається музика та плавні рухи.</div>
+
+      </div>
+
+      <div class="card">
+
+        <img src="photo4.jpg" alt="Мої досягнення">
+
+        <div class="h">Мої досягнення</div>
+
+        <div>Я закінчила гімназію з відзнакою та отримувала похвальні грамоти за гарні результати в навчанні.</div>
+
+      </div>
+
     </div>
 
-    <div class="footer">
-      2026@savondasha
-    </div>
+  </div>
 
-  </body>
+  <div class="footer">
+
+    2026@savondasha
+
+  </div>
+
+</body>
+
 </html>
